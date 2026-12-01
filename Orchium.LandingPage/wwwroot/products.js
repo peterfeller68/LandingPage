@@ -1,16 +1,25 @@
 // Update these entries as your products launch. Each product gets its own subdomain.
 const products = [
-  {
-    number: "01",
-    name: "JobShark",
-    category: "A focused tool",
-    description: "A short introduction to your first product. Tell visitors what it helps them do and why it matters.",
-    url: "https://jobshark.orchium.io",
-    theme: "red",
-    symbol: "✳"
-},
+    {
+        number: "01",
+        name: "Bottrader",
+        category: "A focused tool",
+        description: "A short introduction to your first product. Tell visitors what it helps them do and why it matters.",
+        url: "https://bottrader.orchium.io",
+        theme: "purple",
+        symbol: "✳"
+    },
+    {
+        number: "02",
+        name: "JobShark",
+        category: "A focused tool",
+        description: "A short introduction to your first product. Tell visitors what it helps them do and why it matters.",
+        url: "https://jobshark.orchium.io",
+        theme: "red",
+        symbol: "✳"
+    },
 {
-    number: "02",
+    number: "03",
     name: "PoolShark",
     category: "A new perspective",
     description: "A short introduction to your next product. Replace this copy with a clear, useful description.",
@@ -19,7 +28,7 @@ const products = [
     symbol: "◌"
 },
 {
-    number: "03",
+    number: "04",
     name: "LandShark",
     category: "A new perspective",
     description: "A short introduction to your next product. Replace this copy with a clear, useful description.",
